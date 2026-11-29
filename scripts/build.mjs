@@ -118,7 +118,12 @@ if (location.search.indexOf('_scan=1') === -1) { fbq('init', '1002367290734793')
 if (location.search.indexOf('_scan=1') === -1) {
 (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "yzoiohtbv8");
 }
-</script>` : ''}
+</script>` : `<!-- Microsoft Clarity (29.11.2026, Leah: "להתקין" on every page) -->
+<script>
+if (location.search.indexOf('_scan=1') === -1) {
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "yzoiohtbv8");
+}
+</script>`}
 <title>${esc(fullTitle)}</title>
 ${description ? `<meta name="description" content="${esc(description)}">` : ''}
 <link rel="canonical" href="${site.baseUrl}/${path ? path + '/' : ''}">
